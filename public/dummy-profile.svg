@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 480" fill="none">
+  <defs>
+    <linearGradient id="girlSkin" x1="210" y1="108" x2="210" y2="305" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6d2ba" />
+      <stop offset="1" stop-color="#e7b292" />
+    </linearGradient>
+    <linearGradient id="girlHair" x1="120" y1="55" x2="300" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2c2023" />
+      <stop offset="1" stop-color="#140f12" />
+    </linearGradient>
+    <linearGradient id="girlBlazer" x1="210" y1="320" x2="210" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e293b" />
+      <stop offset="1" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="girlTop" x1="210" y1="334" x2="210" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc" />
+      <stop offset="1" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Back flowing hair behind shoulders -->
+  <path
+    d="M112 184c-14 58-22 128-10 190 22 22 68 30 108 30s86-8 108-30c12-62 4-132-10-190-14-64-48-110-98-110s-84 46-98 110Z"
+    fill="url(#girlHair)"
+  />
+
+  <!-- Blazer & Inner Top -->
+  <path d="M58 480c12-94 64-142 152-142s140 48 152 142H58Z" fill="url(#girlBlazer)" />
+  <path d="M158 338c15 18 33 28 52 28s37-10 52-28l-16 142h-72l-16-142Z" fill="url(#girlTop)" />
+  <path d="M154 338 126 398l34 22-8 60h22l-20-142Z" fill="#334155" />
+  <path d="M266 338 294 398l-34 22 8 60h-22l20-142Z" fill="#334155" />
+
+  <!-- Neck -->
+  <path d="M178 272h64v70c0 16-14 28-32 28s-32-12-32-28v-70Z" fill="#e2ae8d" />
+  <path d="M178 278c10 14 24 20 38 20 11 0 19-3 26-8v-18h-64v6Z" fill="#cb906f" opacity="0.45" />
+
+  <!-- Ears & Stud Earrings -->
+  <ellipse cx="136" cy="208" rx="12" ry="19" fill="#e6b292" />
+  <ellipse cx="284" cy="208" rx="12" ry="19" fill="#e6b292" />
+  <circle cx="136" cy="222" r="4" fill="#f8fafc" />
+  <circle cx="284" cy="222" r="4" fill="#f8fafc" />
+
+  <!-- Face -->
+  <path d="M138 176c0-50 32-84 72-84s72 34 72 84v28c0 52-32 88-72 88s-72-36-72-88v-28Z" fill="url(#girlSkin)" />
+
+  <!-- Hair bangs / crown parting -->
+  <path
+    d="M124 188c-2-58 20-112 86-116 66-4 88 52 86 116-8-30-26-54-56-68-14-6-26-10-34-12-10 16-30 34-54 46-12 6-22 18-28 34Z"
+    fill="url(#girlHair)"
+  />
+  <path
+    d="M198 86c22-14 54-10 74 12 12 14 20 34 22 56-16-24-38-42-68-48-14-3-24-10-28-20Z"
+    fill="#3a2a2e"
+    opacity="0.45"
+  />
+
+  <!-- Soft eyebrows -->
+  <path d="M154 172c12-6 25-6 36-2" stroke="#23191b" stroke-width="4.8" stroke-linecap="round" />
+  <path d="M230 170c11-4 24-4 36 2" stroke="#23191b" stroke-width="4.8" stroke-linecap="round" />
+
+  <!-- Eyes & subtle lashes -->
+  <ellipse cx="174" cy="196" rx="9" ry="7" fill="#ffffff" />
+  <circle cx="175" cy="196" r="4.6" fill="#1e1819" />
+  <circle cx="176.5" cy="194.5" r="1.4" fill="#ffffff" />
+  <path d="M164 192c6-4 14-4 20 0" stroke="#1e1819" stroke-width="2" stroke-linecap="round" />
+
+  <ellipse cx="246" cy="196" rx="9" ry="7" fill="#ffffff" />
+  <circle cx="245" cy="196" r="4.6" fill="#1e1819" />
+  <circle cx="246.5" cy="194.5" r="1.4" fill="#ffffff" />
+  <path d="M236 192c6-4 14-4 20 0" stroke="#1e1819" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Modern round glasses -->
+  <circle cx="174" cy="197" r="24" stroke="#1e293b" stroke-width="4" fill="rgba(255,255,255,0.08)" />
+  <circle cx="246" cy="197" r="24" stroke="#1e293b" stroke-width="4" fill="rgba(255,255,255,0.08)" />
+  <path d="M198 195c7-4 17-4 24 0" stroke="#1e293b" stroke-width="4" stroke-linecap="round" />
+  <path d="M138 194l12 2M270 196l12-2" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round" />
+
+  <!-- Soft blush -->
+  <ellipse cx="158" cy="222" rx="11" ry="6" fill="#e58c82" opacity="0.28" />
+  <ellipse cx="262" cy="222" rx="11" ry="6" fill="#e58c82" opacity="0.28" />
+
+  <!-- Nose -->
+  <path d="M210 196v26c0 5-5 8-10 8" stroke="#c98d6d" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Warm smile -->
+  <path d="M188 248c13 13 31 13 44 0" stroke="#b96d63" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M192 249c11 10 25 10 36 0-9 2.5-27 2.5-36 0Z" fill="#ffffff" />
+</svg>

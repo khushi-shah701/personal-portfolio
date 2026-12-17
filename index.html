@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khushi Shah | Portfolio</title>
+    <script>
+      (function () {
+        localStorage.removeItem("portfolio-theme");
+        var now = new Date();
+        var utcMinutes = now.getUTCHours() * 60 + now.getUTCMinutes();
+        var istHour = Math.floor(((utcMinutes + 330) % 1440) / 60);
+        var theme = istHour >= 6 && istHour < 19 ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+
+        var savedSeason = localStorage.getItem("portfolio-season");
+        var istDate = new Date(now.getTime() + 330 * 60000);
+        var month = istDate.getUTCMonth();
+        var defaultSeason =
+          month >= 2 && month <= 4
+            ? "spring"
+            : month >= 5 && month <= 7
+              ? "summer"
+              : month >= 8 && month <= 10
+                ? "autumn"
+                : "winter";
+        var season =
+          savedSeason === "spring" ||
+          savedSeason === "summer" ||
+          savedSeason === "autumn" ||
+          savedSeason === "winter"
+            ? savedSeason
+            : defaultSeason;
+        document.documentElement.setAttribute("data-season", season);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
